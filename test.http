@@ -1,0 +1,8 @@
+POST http://127.0.0.1:5000/inventory
+Content-Type: application/json
+
+{
+    "name": "Widget A",
+    "quantity": 50,
+    "description": "High-quality widget"
+}
